@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "BOSS直聘·收藏职位一键AI打招呼",
+  "version": "1.0.0",
+  "description": "收藏/感兴趣职位一键批量打招呼：自动抓 JD，按你的真实简历事实生成话术，自动进入聊天页发送。支持任意 OpenAI 兼容 API（DeepSeek / 通义 / moonshot 等）。",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "BOSS 打招呼助手",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.zhipin.com/web/geek/*",
+        "https://www.zhipin.com/job_detail/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://www.zhipin.com/*",
+    "https://api.deepseek.com/*",
+    "https://open.bigmodel.cn/*",
+    "https://dashscope.aliyuncs.com/*",
+    "https://api.moonshot.cn/*"
+  ]
+}
