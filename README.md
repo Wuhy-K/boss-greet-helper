@@ -2,6 +2,10 @@
 
 在 BOSS 直聘上，对**收藏 / 感兴趣**的职位批量一键打招呼：自动进入岗位详情页抓 JD → 按你的真实简历事实调用大模型 API 生成针对性话术 → 自动进入聊天页发送。
 
+是专门针对于**感兴趣**这个收藏页面的一键打招呼，如果想批量筛选投递可以用其他插件，比如bosshelper之类的。
+
+是需要API Key的。
+
 > 本项目基于油猴脚本 [boss-greet-helper.user.js](boss-greet-helper.user.js) 改造为 Chrome / Edge MV3 扩展。**功能完全一致**，区别仅在于存储桥接（`GM_*` → `chrome.storage`）和跨域请求转发（content script → background service worker）。
 
 ---
